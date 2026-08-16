@@ -1,0 +1,17 @@
+{
+  "number": 339,
+  "name": "database-schema-explorer",
+  "title": "Database Schema Explorer",
+  "niche": "tenant-aware relational schema design",
+  "target_user": "database designers",
+  "primary_skill": "MySQL schema modeling",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for tenant-aware relational schema design.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain database-schema addresses tenant-aware relational schema design; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 34,
+  "workflow_index": 9
+}
